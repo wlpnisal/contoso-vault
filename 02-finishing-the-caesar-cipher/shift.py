@@ -42,7 +42,7 @@ assert plaintext==message
 
 
 
-#Another method that I did, I just 
+#Another method that I did, I just added the shifted lines after each if condition and I'll mark them as 's' infront of the changes.
 
 
 # ALPHABET_SIZE: int = 26
@@ -54,12 +54,12 @@ assert plaintext==message
 
 # for letter in message:
 #     if "A"<= letter <="Z":
-#       shifted: int = ord(letter)+key
+#       shifted: int = ord(letter)+key #s
 #       if shifted>ord("Z"):
 #        shifted -= ALPHABET_SIZE
 #       ciphertext += chr(shifted)
 #     elif "a"<= letter <="z":
-#       shifted: int = ord(letter)+key
+#       shifted: int = ord(letter)+key #s
 #       if shifted>ord("z"):
 #         shifted -= ALPHABET_SIZE
 #       ciphertext += chr(shifted)
@@ -71,12 +71,12 @@ assert plaintext==message
 
 # for letter in ciphertext:
 #     if "A"<= letter <="Z":
-#       shifted: int = ord(letter)-key
+#       shifted: int = ord(letter)-key #s
 #       if shifted<ord("A"):
 #        shifted += ALPHABET_SIZE
 #       plaintext += chr(shifted)
 #     elif "a"<= letter <="z":
-#       shifted: int = ord(letter)-key
+#       shifted: int = ord(letter)-key #s
 #       if shifted<ord("a"):
 #         shifted += ALPHABET_SIZE
 #       plaintext += chr(shifted)
