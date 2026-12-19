@@ -1,11 +1,9 @@
-def count_letters(text: str)-> str:
+def count_letters(text: str)-> int:
   count: int = 0
   for char in text:
-    if "A"<=char<="Z":
-      count+=1
-    if "a"<=char<="z":
-      count+=1
-    
+    if char.isalpha():
+      count += 1
+
   return count
 
 
